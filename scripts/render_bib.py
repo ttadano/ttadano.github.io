@@ -267,7 +267,8 @@ def main():
     )
 
     # CV partials (consumed in Phase 5)
-    (GEN / "cv_papers.md").write_text(numbered([pub_line(e) for e in by_desc(jour + prep)]) + "\n", encoding="utf-8")
+    (GEN / "cv_papers.md").write_text(numbered([pub_line(e) for e in jour]) + "\n", encoding="utf-8")
+    (GEN / "cv_preprints.md").write_text(numbered([pub_line(e) for e in prep]) + "\n", encoding="utf-8")
     (GEN / "cv_reviews.md").write_text(numbered([pub_line(e) for e in revs]) + "\n", encoding="utf-8")
     (GEN / "cv_talks.md").write_text(numbered([talk_line(e) for e in inv]) + "\n", encoding="utf-8")
 

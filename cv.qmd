@@ -44,6 +44,7 @@ Permanent magnets · Perovskites · Methodology development · Numerical algorit
 
 ## Employment
 
+- **Sep 2026 –** Specially Appointed Associate Professor (concurrent), Institute of Science Tokyo, Japan (NIMS Joint Graduate School Program)
 - **Apr 2024 –** Group Leader, National Institute for Materials Science (NIMS), Japan
 - **Apr 2021 – Mar 2024** — Senior Researcher, NIMS, Japan
 - **Apr 2019 – Mar 2021** — Researcher, NIMS, Japan
@@ -54,8 +55,9 @@ Permanent magnets · Perovskites · Methodology development · Numerical algorit
 
 ## Awards
 
+- **May 2026** — HPCI Software Award for Excellence (First Prize), Development Category (RESPACK)
 - **Apr 2025** — The 20th NIMS President Award: Research Encouragement
-- **May 2024** — HPCI Software Award for Excellence (First Prize), Development Category
+- **May 2024** — HPCI Software Award for Excellence (First Prize), Development Category (ALAMODE)
 - **Apr 2024** — The Young Scientists' Award, MEXT
 - **Nov 2021** — Condensed-Matter Science Prize (Theory Division)
 - **Mar 2019** — Young Scientist Award, Physical Society of Japan
@@ -79,6 +81,10 @@ Permanent magnets · Perovskites · Methodology development · Numerical algorit
 ## Peer-reviewed Papers
 
 {{< include _gen/cv_papers.md >}}
+
+## Preprints
+
+{{< include _gen/cv_preprints.md >}}
 
 ## Reviews & Book Chapters
 

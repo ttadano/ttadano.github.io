@@ -67,6 +67,7 @@ Permanent magnets · Perovskites · Methodology development · Numerical algorit
 
 ## Grants
 
+- **Apr 2026 – Mar 2031** — Grant-in-Aid for Scientific Research (S), MEXT (Co-investigator; PI: Prof. D. Chiba)
 - **Apr 2025 – Mar 2030** — Grant-in-Aid for Transformative Research Areas (A), "Correlation Design Science", MEXT (Co-investigator; PI: Prof. R. Arita)
 - **Apr 2024 – Mar 2027** — Grant-in-Aid for Scientific Research (A), MEXT (Co-investigator; PI: Prof. R. Arita)
 - **Oct 2023 – Mar 2027** — PRESTO, JST

@@ -10,6 +10,9 @@ project:
   render:
     - "*.qmd"
     - "news/*.qmd"
+  # Static files copied verbatim to the site (not linked from any page).
+  resources:
+    - "slides/*.pdf"
 
 website:
   title: "Terumasa Tadano"

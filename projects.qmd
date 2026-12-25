@@ -5,6 +5,10 @@ aliases:
 ---
 
 ## Ongoing
+- **[AI for Materials を実現するマテリアルAI基盤の構築](https://www.nims.go.jp/ai4m/cyber/index.html#about)**  
+  JST　AI for Science 革新的研究推進事業 (ARiSE) 戦略ターゲット1-1 (2026〜2028年度)
+- **[AI技術を活用した計算材料科学の開拓とマテリアル共創 (AICoMS)](https://www.mext.go.jp/b_menu/boshu/detail/mext_00550.html)**  
+  文部科学省　次世代計算科学グランドリーチプログラム (2026〜2030年度) (研究代表者：久保 百司)
 - **[ナノ・エラストロニクス](https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-26K21747/)**  
   科研費　基盤研究（S）（2026〜2030年度）（研究代表者：千葉 大地）
 - **[相関設計で挑む量子創発](https://cds.phys.s.u-tokyo.ac.jp)**  

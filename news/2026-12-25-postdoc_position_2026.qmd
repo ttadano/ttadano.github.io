@@ -1,0 +1,22 @@
+---
+title: "Open Postdoc Position / ポスドク研究員を公募しております"
+date: 2026-12-25
+---
+
+We are looking for a few motivated postdoctoral researchers to join the Spin Theory Group at NIMS. The work covers the development of first-principles methods and codes for predicting finite-temperature properties (electron correlation, phonons, magnons), and materials exploration using LLMs and universal machine-learning interatomic potentials. The main targets are permanent magnets, thermoelectric materials, and superconductors.
+
+- **Starting date:** at the earliest possible date from April 2027 onward (negotiable)
+- **Term:** one year, renewable based on annual review (up to five years)
+- **Deadline:** open until filled
+
+For more details and how to apply, please refer to the following link: <https://www.nims.go.jp/eng/employment/data/ofae4p0000004ezh.html>
+
+NIMS磁性理論グループでは、ポスドク研究員を若干名公募しております。
+電子相関やフォノン・マグノンなどの素励起の効果を取り入れ、有限温度の物性を高精度に予測する第一原理計算手法・コードの開発と応用、およびLLMや汎用機械学習原子間ポテンシャルを活用した材料探索に取り組んで頂きます。主な対象は永久磁石材料、熱電変換材料、超伝導体などです。
+
+- **着任時期:** 2027年4月以降の早い時期（応相談）
+- **任期:** 1年間（年次審査により更新の可能性あり、最長5年）
+- **応募締切:** 適任者が決定次第
+
+詳細・応募方法は以下のリンクをご覧ください。
+<https://www.nims.go.jp/employment/data/hjmkfa0000008uh6.html>
